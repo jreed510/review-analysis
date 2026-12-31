@@ -1,4 +1,4 @@
-import re
+import emoji
 
 def clean_review_text(review)
 
@@ -6,6 +6,6 @@ def clean_review_text(review)
     review = review.lower()
 
     # Remove digits from text
-    review = re.sub(r'\d+','', review)
+    review = emoji.demojize(review)
 
     return review
