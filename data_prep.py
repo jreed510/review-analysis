@@ -6,6 +6,6 @@ def clean_review_text(review)
     review = review.lower()
 
     # Remove digits from text
-    review = emoji.demojize(review)
+    reviews = emoji.demojize(review)
 
-    return review
+    return reviews
