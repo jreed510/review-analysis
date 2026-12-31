@@ -1,0 +1,15 @@
+# ignore test file file
+test_ignore.csv
+
+
+# Ignore data folder
+data/
+
+# ignore all csv files
+#.csv
+
+# ignore virtual env folder
+venv/
+
+# ignore environment variable file - don't want to push API key to github
+.env
